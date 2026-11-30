@@ -1,0 +1,5 @@
+body { font-family: Arial; text-align: center; background: #f0f2f5; }
+h1 { color: #1A73E8; }
+.box { background: white; width: 350px; margin: auto; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px gray; }
+input { width: 90%; padding: 10px; }
+button { background: #1A73E8; color: white; padding: 10px 20px; border: none; border-radius: 5px; }
